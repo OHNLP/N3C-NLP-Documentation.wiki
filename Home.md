@@ -1,10 +1,11 @@
 SOP for N3C NLP
 
-## Synthetic directive raw document creation 
-How to generate documents...  
-How to sample
-How to annotate
+* Concept List
+* COVID 19 Clinical Concept Glossary
+* N3C NLP Infrastructure
+* Risk Factors
+* Synthetic directive raw document creation
 
-https://github.com/OHNLP/Backbone
+(End to End Infrastructure)[https://github.com/OHNLP/Backbone]
 
 
