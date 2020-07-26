@@ -1,4 +1,3 @@
-SOP for N3C NLP
 
 * Concept List
 * COVID 19 Clinical Concept Glossary
