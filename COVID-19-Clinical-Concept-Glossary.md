@@ -1,4 +1,3 @@
-# COVID 19 Clinical Concept Glossary
 
 ###  Annotation guideline for COVID 19 concepts
 Under raw categories (how CIDO categories them)
