@@ -1,1 +1,6 @@
-Welcome to the COVID19-Documentation wiki!
+SOP for N3C NLP
+
+## Synthetic directive raw document creation 
+How to generate documents...  
+
+
