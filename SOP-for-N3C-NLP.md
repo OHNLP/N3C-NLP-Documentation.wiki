@@ -5,6 +5,6 @@
 * Risk Factors
 * Synthetic directive raw document creation
 
-[End to End Infrastructure](https://github.com/OHNLP/Backbone)
+* [End to End Infrastructure](https://github.com/OHNLP/Backbone)
 
 
