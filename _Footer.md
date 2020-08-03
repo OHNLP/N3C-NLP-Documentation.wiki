@@ -1,1 +1,1 @@
-This is work-in-progress of the OHNLP group. 
+This documentation site including its contents of concept glossary, risk factors and architecture is work-in-progress of the OHNLP group. 
