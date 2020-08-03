@@ -2,8 +2,9 @@ Welcome to N3C NLP documentation!
 
 
 * COVID 19 Clinical Concept Glossary
-  * Concept List
-  * Risk Factors
+  * [Concept List](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Complications)
+  * [Risk Factors](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Risk-Factors)
+  * [Complications](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Complications)
 
 * N3C NLP Infrastructure
 * Synthetic directive raw document creation
