@@ -1,11 +1,11 @@
 Welcome to N3C NLP documentation!
 
 
-* Concept List
 * COVID 19 Clinical Concept Glossary
-* N3C NLP Infrastructure
-* Risk Factors
-* Synthetic directive raw document creation
+  * Concept List
+  * Risk Factors
 
+* N3C NLP Infrastructure
+* Synthetic directive raw document creation
 * [End to End Infrastructure](https://github.com/OHNLP/Backbone)
 
