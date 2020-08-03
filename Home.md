@@ -1,4 +1,4 @@
-Welcome to COVID NLP documentation!
+Welcome to N3C NLP documentation!
 
 
 * Concept List
