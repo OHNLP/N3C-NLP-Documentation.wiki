@@ -1,1 +1,1 @@
-This documentation site including its contents of concept glossary, risk factors and architecture is work-in-progress of the OHNLP group. 
+This documentation site including its contents of concept glossary, risk factors and architecture is work-in-progress of the N3C and OHNLP groups. For any production and research usages, please defer to a later notice.
