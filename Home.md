@@ -7,7 +7,8 @@ Welcome to N3C NLP documentation!
   * [Complications](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Complications)
 
 * N3C NLP Infrastructure
-  * [End to End Implementation](https://github.com/OHNLP/Backbone)
+  * [[Documentation](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/N3C-NLP-Infrastructure)]
+  * [[Source code](https://github.com/OHNLP/Backbone)]
 
 * Synthetic directive raw document creation
 
