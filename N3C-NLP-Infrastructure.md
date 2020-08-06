@@ -1,6 +1,6 @@
 ## General Architecture
 
-![N3C NLP Architecture](https://github.com/ymnliu/MedTaggerWeb/blob/rest/doc/n3c-nlp-arch.png)
+![N3C NLP Architecture](https://raw.githubusercontent.com/OHNLP/N3C-NLP-Documentation/master/n3c-nlp-arch.png)
 
 ## Things to do
 To tentatively name the TODOs:
