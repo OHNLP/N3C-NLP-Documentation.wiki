@@ -1,26 +1,42 @@
 # Concept/Term List
-Signs and symptoms
-* Dry cough
-* Fever
+ 
+Signs and Symptoms	 
+1) FEVER	
+2) CHILL	
+3) COUGH	 
+4) FATIGUE	 
+5) NASAL OBSTRUCTION	 
+6) LOSS OF APPETITE	 
+7) DIARRHEA	  
+8) ABDOMINAL PAIN	 
+9) NAUSEA	 
+10) VOMITING	 
+11) SORE THROAT	 
+12) HEADACHE	 
+13) MYALGIA	 
+14) LOSS OF TASTE	 
+15) LOSS OF SMELL	 
+16) DYSPNEA	 
+17) CHEST PAIN	 
+18) DELIRIUM	 
+19) HYPERSOMNIA	 
+20) CYANOSIS	
+
+Lab test
 * Lymphopenia
-* Sore Throat
-* Ground Flass Infiltrates
 * Elevated LDH
-* Diarrhea
-* Nasal Congestion
-* Loss of Appetite
-* Fatigue
-* Dyspnea
-* Headache
-* Myalgia
-* Abdominal Pain
-* Patchy Infiltrates
 * Elevated PT Time
-* Influenza
-* COVID 19 Virus 
+* COVID 19 Virus test
 * COVID 19 Antibody test
 
-Risk factors
+Imaging
+* Ground Glass Infiltrates
+* Patchy Infiltrates
+
+Differentiation
+* Influenza
+
+Risk factors for severe diseases
 * AllAge_conditions_certainRisk	Chronic kidney disease
 * AllAge_conditions_certainRisk	COPD (chronic obstructive pulmonary disease)
 * AllAge_conditions_certainRisk	Immunocompromised state (weakened immune system) from solid organ transplant
@@ -49,3 +65,14 @@ Risk factors
 * AllAge_condition_mightRisk	Type 1 diabetes mellitus
 
 Complications
+* pneumonia
+* hypoxemic respiratory failure/ARDS
+* sepsis and septic shock
+* cardiomyopathy
+* arrhythmia
+* acute kidney injury
+* secondary bacterial infections
+* thromboembolism
+* gastrointestinal bleeding
+* polyneuropathy
+* myopathy
