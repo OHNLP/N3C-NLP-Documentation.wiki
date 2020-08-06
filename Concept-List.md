@@ -1,26 +1,26 @@
 # Concept/Term List
  
 Signs and Symptoms	 
-* FEVER	
-* CHILL	
-* COUGH	 
-* FATIGUE	 
-* NASAL OBSTRUCTION	 
-* LOSS OF APPETITE	 
-* DIARRHEA	  
-* ABDOMINAL PAIN	 
-* NAUSEA	 
-* VOMITING	 
-* SORE THROAT	 
-* HEADACHE	 
-* MYALGIA	 
-* LOSS OF TASTE	 
-* LOSS OF SMELL	 
-* DYSPNEA	 
-* CHEST PAIN	 
-* DELIRIUM	 
-* HYPERSOMNIA	 
-* CYANOSIS	
+* Fever
+* Chill
+* Cough  
+* Fatigue 
+* Nasal obstruction	 
+* Loss of appetite
+* Diarrhea  
+* Abdominal pain
+* Nausea
+* Vomiting	 
+* Sore throat 
+* Headache 
+* Myalgia 
+* Loss of taste
+* Loss of smell 
+* Dyspnea 
+* Chest pain
+* Delirium 
+* Hypersomnia 
+* Cyanosis
 
 Lab test
 * Lymphopenia
@@ -65,14 +65,14 @@ Risk factors for severe diseases
 * AllAge_condition_mightRisk	Type 1 diabetes mellitus
 
 Complications
-* pneumonia
-* hypoxemic respiratory failure/ARDS
-* sepsis and septic shock
-* cardiomyopathy
-* arrhythmia
-* acute kidney injury
-* secondary bacterial infections
-* thromboembolism
-* gastrointestinal bleeding
-* polyneuropathy
-* myopathy
+* Pneumonia
+* Hypoxemic respiratory failure/ARDS
+* Sepsis and septic shock
+* Cardiomyopathy
+* Arrhythmia
+* Acute kidney injury
+* Secondary bacterial infections
+* Thromboembolism
+* Gastrointestinal bleeding
+* Polyneuropathy
+* Myopathy
