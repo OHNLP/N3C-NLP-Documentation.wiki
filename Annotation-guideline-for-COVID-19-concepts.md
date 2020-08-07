@@ -1,14 +1,9 @@
+# COVID-19 Concepts Annotation Guidelines 
 
-
-
-
-
-
-COVID-19 Concepts Annotation Guidelines
+Download: [v3.0](https://docs.google.com/document/d/1es9MaUOfnQDb3oeOiSZFLEogxCp3K6q1ccZhhpQuGXQ/edit?usp=sharing)
  
-
  
-Table of Contents
+## Table of Contents
 Background	 
 Annotation Tool	 
 Signs and Symptoms	 
@@ -38,10 +33,10 @@ Attributes:
 1) CERTAINTY	 
 
  
-Background 
+## Background 
 The fast spread of the emerging infectious coronavirus disease-2019 (COVID-19), caused by severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), led to a worldwide pandemic with high morbidity and mortality rates 1. This guideline describes the specific types of information that should be annotated for detecting essential concepts in COVID-19 including signs and symptoms, some risk factors of severe disease, etc. For indication keywords, the corresponding attributes should be also annotated (details are in the Attributes section). 
 
-Annotation Tool
+## Annotation Tool
 The annotation tool for this project is the Multi-document Annotation Environment (MAE), a Java-based natural language annotation software package. MAE is a non-web-based annotation tool. All annotation tasks will be defined in a document type definition (DTD) file. Due to its lightweight feature, the software can be easily shared and updated across multiple sites without configuration and testing. 
 
 Application: MAE_v2.2.9.jar
@@ -49,7 +44,7 @@ DTD version: covid_XX.dtd
 Download: https://github.com/keighrim/mae-annotation
 
  
-Signs and Symptoms
+## Signs and Symptoms
 
 The following signs and symptoms were collected from CDC and Mayo Clinic website as well as literature review.
 https://www.cdc.gov/coronavirus/2019-ncov/symptoms-testing/symptoms.html
@@ -400,7 +395,7 @@ Or any other mention of cyanosis.
 Example: Head: Reveals a bluish lip discoloration with breathing with purse lips.
 Exclusion: allergy reaction
 
-Risk factors for severe diseases
+## Risk factors for severe diseases
 1) PREGNANCY
 
 Pregnancy is the term used to describe the period in which a fetus develops inside a woman's womb or uterus.
@@ -439,7 +434,7 @@ Positive
 
  
  
-*yellow highlight is a default value
+* yellow highlight is a default value
 
  
 
