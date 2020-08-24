@@ -1,6 +1,6 @@
 # COVID-19 Concepts Annotation Guidelines 
 
-This annotation guideline was developed in collaboration with the Coronavirus Infectious Disease Ontology (CIDO) team. 
+This annotation guideline was developed in collaboration with the Coronavirus Infectious Disease Ontology (CIDO) team led by Dr. Yongqun He. 
 Reference: https://www.nature.com/articles/s41597-020-0523-6
 
 Download: [v3.0](https://docs.google.com/document/d/1es9MaUOfnQDb3oeOiSZFLEogxCp3K6q1ccZhhpQuGXQ/edit?usp=sharing)
