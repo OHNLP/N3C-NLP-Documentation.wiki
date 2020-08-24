@@ -37,7 +37,8 @@ Attributes:
 
  
 ## Background 
-The fast spread of the emerging infectious coronavirus disease-2019 (COVID-19), caused by severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), led to a worldwide pandemic with high morbidity and mortality rates 1. This guideline describes the specific types of information that should be annotated for detecting essential concepts in COVID-19 including signs and symptoms, some risk factors of severe disease, etc. For indication keywords, the corresponding attributes should be also annotated (details are in the Attributes section). 
+The fast spread of the emerging infectious coronavirus disease-2019 (COVID-19), caused by severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), led to a worldwide pandemic with high morbidity and mortality rates 1. This guideline describes the specific types of information that should be annotated for detecting essential concepts in COVID-19 including signs and symptoms, some risk factors of severe disease, etc. For indication keywords, the corresponding attributes should be also annotated (details are in the Attributes section). This annotation guideline was developed in collaboration with the Coronavirus Infectious Disease Ontology (CIDO) team led by Dr. Yongqun He. Reference: https://www.nature.com/articles/s41597-020-0523-6
+
 
 ## Annotation Tool
 The annotation tool for this project is the Multi-document Annotation Environment (MAE), a Java-based natural language annotation software package. MAE is a non-web-based annotation tool. All annotation tasks will be defined in a document type definition (DTD) file. Due to its lightweight feature, the software can be easily shared and updated across multiple sites without configuration and testing. 
