@@ -3,6 +3,7 @@ We would like to document the steps for the deidentification of clinical narrati
 ## Prerequisites
 - Java 8
 - A database connection with login credentials 
+  - Currently with supports of `HSQL`, `MySQL`, `PostgresQL` and `Oracle DB`. 
 - The corresponding JDBC Driver
 
 ## Setup
@@ -10,7 +11,13 @@ We would like to document the steps for the deidentification of clinical narrati
 We are using the [notes-deidentification](https://bitbucket.org/MCW_BMI/notes-deidentification-standalone/src/master/) tool developed by the 
 Medical College of Wisconsin Biomedical Informatics team.  
 
-The minimal requirements of the columns for the deid algorithm includes `id`, `note_text` and `date_off` defined as: 
+Obtain the library of `notes-deidentification` via:
+
+```
+git clone https://bitbucket.org/MCW_BMI/notes-deidentification-standalone.git
+```
+
+Regarding the input from the database, the minimal requirements of the columns for the deid algorithm includes `id`, `note_text` and `date_off` defined as: 
 
   - `id`: unique note identifier
   - `note_text`: text to be de-identified.
