@@ -1,5 +1,8 @@
 We would like to document the steps for the deidentification of clinical narratives for N3C. 
 
+![n3c-deid-workflow](https://raw.githubusercontent.com/OHNLP/N3C-NLP-Documentation/master/n3c-deid-workflow.png)
+
+
 ## Prerequisites
 - Java 8
 - A database connection with login credentials 
