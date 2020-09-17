@@ -8,7 +8,7 @@ Welcome to N3C NLP documentation!
 
 * N3C NLP Infrastructure
   * [Documentation](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/N3C-NLP-Infrastructure)
-  * [Source code](https://github.com/OHNLP/Backbone)
+  * [OHNLP Backbone](https://github.com/OHNLP/Backbone)
   * [Synthetic directive raw document creation](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Synthetic-directive-raw-document-creation)
 
 
