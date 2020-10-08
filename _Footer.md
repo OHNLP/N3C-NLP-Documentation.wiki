@@ -1,1 +1,1 @@
-https://docs.google.com/document/d/1JHIYzrfCpLvBsTVd9ECBhGfxNp7JaUavdhEan-SiWdE/edit
+This site including its contents of concept glossary, risk factors and architecture is a demonstration of work-in-progress of the N3C and OHNLP groups. For any production and research usages, please defer to a later notice.
