@@ -10,11 +10,13 @@ Welcome to N3C NLP documentation!
   * [Annotation guideline for COVID 19 concepts](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Annotation-guideline-for-COVID-19-concepts)
   * [MAE COVID Annotation Schema](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/MAE-COVID-Annotation-Schema)
   * [Signs Symptoms Codes](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Signs_Symptoms_Codes)
-
+  * [Cohort Definition Guideline](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Cohort-Definition-Guideline)
 
 * N3C NLP Infrastructure
   * [Introduction](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/N3C-NLP-Infrastructure)
   * [OHNLP Backbone](https://github.com/OHNLP/Backbone)
   * [Synthetic directive raw document creation](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Synthetic-directive-raw-document-creation)
+  * [Deidentification Process](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Deidentification-Process)
+
 
 
