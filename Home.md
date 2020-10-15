@@ -6,6 +6,9 @@ Welcome to N3C NLP documentation!
   * [Risk Factors](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Risk-Factors)
   * [Complications](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Complications)
 
+* COVID 19 Clinical Concept Annotation Resources
+  * COVID 19 Clinical Concept Glossary
+
 * N3C NLP Infrastructure
   * [Introduction](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/N3C-NLP-Infrastructure)
   * [OHNLP Backbone](https://github.com/OHNLP/Backbone)
