@@ -8,6 +8,8 @@ Welcome to N3C NLP documentation!
 
 * COVID 19 Clinical Concept Annotation Resources
   * [Annotation guideline for COVID 19 concepts](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Annotation-guideline-for-COVID-19-concepts)
+  * [MAE COVID Annotation Schema](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/MAE-COVID-Annotation-Schema)
+  * [Signs Symptoms Codes](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Signs_Symptoms_Codes)
 
 
 * N3C NLP Infrastructure
