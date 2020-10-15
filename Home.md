@@ -7,7 +7,8 @@ Welcome to N3C NLP documentation!
   * [Complications](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Complications)
 
 * COVID 19 Clinical Concept Annotation Resources
-  * https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Annotation-guideline-for-COVID-19-concepts
+  * [Annotation guideline for COVID 19 concepts](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Annotation-guideline-for-COVID-19-concepts)
+
 
 * N3C NLP Infrastructure
   * [Introduction](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/N3C-NLP-Infrastructure)
