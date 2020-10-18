@@ -22,7 +22,7 @@ Signs and Symptoms
 * Hypersomnia 
 * Cyanosis
 
-Lab test
+Lab test & results
 * Lymphopenia
 * Elevated LDH
 * Elevated PT Time
