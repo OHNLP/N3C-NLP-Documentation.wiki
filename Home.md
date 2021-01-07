@@ -1,4 +1,4 @@
-Welcome to N3C NLP documentation!
+Welcome to N3C NLP documentation. This is the content list of the resources we are preparing in the N3C NLP subgroup. 
 
 
 * COVID 19 Clinical Concept Glossary
