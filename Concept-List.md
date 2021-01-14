@@ -78,3 +78,7 @@
 * Myopathy
 
 ## Side Effects/Adverse Events of Vaccine
+- Fever
+- Chills
+- Tiredness
+- Headache
