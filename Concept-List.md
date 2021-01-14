@@ -1,6 +1,6 @@
 # Concept/Term List
  
-Signs and Symptoms	 
+## Signs and Symptoms	 
 * Fever
 * Chill
 * Cough  
@@ -22,21 +22,21 @@ Signs and Symptoms
 * Hypersomnia 
 * Cyanosis
 
-Lab test & results
+## Lab test & results
 * Lymphopenia
 * Elevated LDH
 * Elevated PT Time
 * COVID 19 Virus test
 * COVID 19 Antibody test
 
-Imaging
+## Imaging
 * Ground Glass Infiltrates
 * Patchy Infiltrates
 
-Differentiation
+## Differentiation
 * Influenza
 
-Risk factors for severe diseases
+## Risk factors for severe diseases
 * AllAge_conditions_certainRisk	Chronic kidney disease
 * AllAge_conditions_certainRisk	COPD (chronic obstructive pulmonary disease)
 * AllAge_conditions_certainRisk	Immunocompromised state (weakened immune system) from solid organ transplant
@@ -64,7 +64,7 @@ Risk factors for severe diseases
 * AllAge_condition_mightRisk	Thalassemia (a type of blood disorder)
 * AllAge_condition_mightRisk	Type 1 diabetes mellitus
 
-Complications
+## Complications
 * Pneumonia
 * Hypoxemic respiratory failure/ARDS
 * Sepsis and septic shock
@@ -76,3 +76,5 @@ Complications
 * Gastrointestinal bleeding
 * Polyneuropathy
 * Myopathy
+
+## Side Effects/Adverse Events of Vaccine
