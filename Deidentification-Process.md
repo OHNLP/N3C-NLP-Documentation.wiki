@@ -1,8 +1,11 @@
 We would like to document the steps for the deidentification of clinical narratives for N3C. 
 
 # Note Inclusion Criteria
-- Inpatients and outpatients with research authorizations 
-- 2 weeks before AND 4 weeks after the lab order date of the first positive COVID-19 result
+- 5 inpatients and 5 outpatients with research authorizations
+- 2 weeks before AND 4 weeks after the lab order date of the first positive COVID-19 results
+  - Select only the notes with more than 1000 characters
+  - Up to 20 notes from each patient
+  - If a patient has more than 20 notes, please stratify the collection based on note date (do NOT cut them off by the date)
 
 # Deidentification Process 
 ![n3c-deid-workflow](https://raw.githubusercontent.com/OHNLP/N3C-NLP-Documentation/master/n3c-deid-workflow1.png)
