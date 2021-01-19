@@ -2,7 +2,7 @@ We would like to document the steps for the deidentification of clinical narrati
 
 # Note Inclusion Criteria
 - Inpatients and outpatients with research authorizations 
-- Two weeks before the lab order date of the first positive COVID-19 result
+- 2 weeks before AND 4 weeks after the lab order date of the first positive COVID-19 result
 
 # Deidentification Process 
 ![n3c-deid-workflow](https://raw.githubusercontent.com/OHNLP/N3C-NLP-Documentation/master/n3c-deid-workflow1.png)
