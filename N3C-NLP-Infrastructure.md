@@ -8,6 +8,10 @@ Source code: https://github.com/OHNLP/Backbone
 
 - Number of notes processed per second
 - Total size of notes (characters)
-- Number of total OMOP CDM note snippets 
+  - Bucket of 1000 (Histogram)
+- Number of total sentences 
 - Number of total extracted concepts from NOTE_NLP
+  - Distribution of extracted concepts per note (Histogram)
+- Note per patient
+  - Distribution in histogram
 
