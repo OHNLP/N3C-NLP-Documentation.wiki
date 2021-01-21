@@ -8,10 +8,10 @@ Source code: https://github.com/OHNLP/Backbone
 
 - Number of notes processed per second
 - Total size of notes (characters)
-  - Bucket of 1000 (Histogram)
+  - Bucket of 1000 in a histogram
 - Number of total sentences 
 - Number of total extracted concepts from NOTE_NLP
   - Distribution of extracted concepts per note (Histogram)
 - Note per patient
-  - Distribution in histogram
+  - Distribution in a histogram
 
