@@ -80,9 +80,12 @@
 ## Side Effects/Adverse Events of Vaccine
 - Fever
 - Chills
+- nausea 
+- vomiting
 - Tiredness/Fatigue
 - Headache
 - Redness or swelling where the shot was given
-- Fatigue
+- pain at the injection site
 - Muscle pain
 - Joint pain
+- swollen lymph nodes in the same arm as the injection
