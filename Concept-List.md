@@ -84,7 +84,6 @@
 - vomiting
 - Tiredness/Fatigue
 - Headache
-- Redness or swelling where the shot was given
 - pain at the injection site
 - Muscle pain
 - Joint pain
