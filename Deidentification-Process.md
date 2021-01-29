@@ -42,4 +42,9 @@ Run `runDid.sh` with the filled variables and the output notes can be found at t
 
 ## Manual Review
 
-If any of the PHI 
+If any of the PHI mentions that were not detected or removed by the `notes-deidentification` need to be manually removed. Depending on the content of PHI, the mentions should be replaced with the following tags: 
+- `[MISS-PHI-NAME]`
+- `[MISS-PHI-DATE]`
+- `[MISS-PHI-ADDRESS]`
+- `[MISS-PHI-ID]`
+- `[MISS-PHI-OTHERS]`
