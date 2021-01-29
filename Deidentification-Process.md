@@ -39,3 +39,7 @@ Given the name of the output table, the notes with PHI removed will be generated
 ## Run
 
 Run `runDid.sh` with the filled variables and the output notes can be found at the table named by `deidnotestablename`. 
+
+## Manual Review
+
+If any of the PHI 
