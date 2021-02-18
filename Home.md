@@ -1,5 +1,6 @@
 Welcome to N3C NLP documentation. This is the content list of the resources we are preparing in the N3C NLP subgroup. 
 
+# N3C NLP meetings
 To participate in the N3C NLP meetings, please visit the [N3C Collaborative Analysis](https://covid.cd2h.org/N3C_analytics) and found the details under the "**Natural Language Processing (NLP)**" subgroup.
 
 
