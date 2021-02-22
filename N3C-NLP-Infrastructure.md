@@ -4,7 +4,7 @@
 
 Source code: https://github.com/OHNLP/Backbone 
 
-## Metrics
+## Metrics of Interest for Testing
 
 - Number of notes processed per second
 - Total size of notes (characters)
