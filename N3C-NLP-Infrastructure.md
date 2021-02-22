@@ -4,6 +4,19 @@
 
 Source code: https://github.com/OHNLP/Backbone 
 
+## Introduction - Video
+A recorded presentation of N3C NLP Infrastructure can be found at https://drive.google.com/file/d/1zEEqWVvUQXw9OCsqEc0G4dMr1hPtMWqp/view?usp=sharing.
+                                       
+### Outline
+- 4:32 - Introduction of the proposed N3C NLP work
+- 13:45 - Overview of the N3C NLP infrastructure
+- 14:52 - Overview of Backbone
+- 17:30 - Demo of the Web GUI for rule editor and dictionary builder
+- 21:00 - Demo and more details of Backbone
+- 41:00 – Q&A
+
+The code repo and more documentation of Backbone can be found at (https://github.com/OHNLP/Backbone).
+
 ## Metrics of Interest for Testing
 
 - Number of notes processed per second
