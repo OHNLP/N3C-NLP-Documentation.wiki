@@ -4,7 +4,7 @@
 
 Source code: https://github.com/OHNLP/Backbone 
 
-## Introduction - Video
+## Introduction - Recorded Presentation
 A recorded presentation of N3C NLP Infrastructure can be found at https://drive.google.com/file/d/1zEEqWVvUQXw9OCsqEc0G4dMr1hPtMWqp/view?usp=sharing.
                                        
 ### Outline
