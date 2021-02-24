@@ -15,4 +15,11 @@ To explore the ruleset, composing a new ruleset, or do real-time testing, you ma
 
 The Rule Editor has 2 modes, `Easy Mode` and `Full Mode`. Once you first enter the Rule Editor page, it will show an empty workspace in `Easy Mode` as shown below. The `Easy Mode` may be sufficient in most of the use cases. 
 
-As an example, we will demonstrate how to view and edit on the baseline `COVID-19` ruleset. Under the Rule Package section, click on the button `COVID-19`. A list of 18 rules (including 1 `REMOVE` rule) will show up.
+As an example, we will demonstrate how to view and edit on the baseline `COVID-19` ruleset. Under the Rule Package section, click on the button `COVID-19`. A list of 18 rules (including 1 `REMOVE` rule) will show up. Click on the concept, the regular expression list of each concept will be displayed. 
+
+* To **add a new concept**, click the `Add New Rule` button next to the `Rule List`. 
+* To **remove a concept**, click the "dust bin" icon on the top-right at the concept card.
+
+Click on the `Test Rules` Button, you will be able to see the annotation from the ruleset. 
+
+> The response time depends on the workload of the server.
