@@ -1,4 +1,4 @@
-# N3C NLP documentation
+# N3C NLP Documentation
 
 Welcome to N3C NLP documentation. This is the content list of the resources we are preparing in the N3C NLP subgroup. 
 
