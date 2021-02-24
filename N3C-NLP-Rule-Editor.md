@@ -35,3 +35,5 @@ Click on the `Test Rules` Button, you will be able to see the annotation from th
 > - All the concepts will be annotated, including the unselected ones, as they are also part of the ruleset.
 
 Once you have finished all the work, you may save the ruleset by specifying a ruleset name under `Package Name` and click `As Zip` button to save it on your disk. 
+
+![download rule set](https://raw.githubusercontent.com/OHNLP/N3C-NLP-Documentation/master/images/download.png)
