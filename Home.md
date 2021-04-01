@@ -5,6 +5,24 @@ Welcome to N3C NLP documentation. This is the content list of the resources we a
 # Meetings
 To participate in the N3C NLP meetings, please visit the [N3C Collaborative Analysis](https://covid.cd2h.org/N3C_analytics) and found the details under the "**Natural Language Processing (NLP)**" subgroup.
 
+# Goals
+The N3C NLP subgroup has been working on several items regarding COVID-19 related NLP efforts.
+* We prepare deidentified corpus from several N3C sites for concept extraction method developments
+  * [How to contribute deid corpus](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Synthetic-directive-raw-document-creation)
+  * [Deidentification Process](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Deidentification-Process)
+* We curate gold standard annotations from clinical texts for various COVID-19 related NLP tasks:
+  * COVID-19 Signs and Symptoms
+  * Adverse Events of Vaccinations
+  * Long COVID
+* We design and develop infrastructure for concept extraction efforts from clinical texts.
+  * [N3C NLP Infrastructure Overview](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/N3C-NLP-Infrastructure)
+  * [OHNLP Backbone](https://github.com/OHNLP/Backbone)
+* We work with N3C sites to contribute data to N3C Enclave.
+  * [How to contribute data to N3C Enclave](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Contributing-data-to-N3C-Enclave)
+
+Please join us if you would like to know more or contribute! 
+
+
 # Resources
 ## COVID 19 Clinical Concept Glossary
   * [Concept List](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Concept-List)
