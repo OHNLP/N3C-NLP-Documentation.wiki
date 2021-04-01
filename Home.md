@@ -19,6 +19,7 @@ To participate in the N3C NLP meetings, please visit the [N3C Collaborative Anal
 
 ## N3C NLP Infrastructure
   * [Introduction](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/N3C-NLP-Infrastructure)
+  * [Contributing data to N3C Enclave](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Contributing-data-to-N3C-Enclave)
   * [OHNLP Backbone](https://github.com/OHNLP/Backbone)
   * [Synthetic directive raw document creation](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Synthetic-directive-raw-document-creation)
   * [Deidentification Process](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Deidentification-Process)
