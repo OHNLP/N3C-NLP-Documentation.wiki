@@ -1,12 +1,20 @@
+This page is the guide for contributing extracted NLP concepts to N3C Enclave. 
+
+# Contact 
 Persons to contact for more information would be the [N3C Phenotype & Data Acquisition Workstream](https://covid.cd2h.org/N3C_phenotype) 
 Lead Emily Pfaff and the [N3C Data Ingestion and Harmonization](https://covid.cd2h.org/N3C_harmonization) Lead Stephanie Hong. 
 
-OHDSI CDM `NOTE`, `NOTE_NLP` table shared as CSV files.
+# Preparing clinical texts
+Please follow the documentation of [OHNLP Backbone](https://github.com/OHNLP/Backbone) to prepare the clinical texts for COVID-19 related concept extraction. 
+
+# Post-processing for OMOP CDM
+After the clinical concepts are extracted and stored in the OMOP CDM `NOTE_NLP` table via [OHNLP Backbone](https://github.com/OHNLP/Backbone), the OHDSI CDM `NOTE`, `NOTE_NLP` table shared as CSV files.
 Note that `person_id`, `visit_occurrence_id` in the CDM `NOTE` table should match that used in the other data files in your submission. Per N3C Requests, `visit_occurrence_id` cannot have a non-matching key.
 
+## Data  Schema
 Data Schema is as follows - note the below for what columns should be truncated for PHI:
 
-NOTE table
+`NOTE` table
 
 * `note_id`: string 
 * `person_id`: bigint - corresponding to the de-identified `person_id` in the rest of your submission
@@ -25,7 +33,7 @@ NOTE table
 
  
 
-`NOTE_NLP `table
+`NOTE_NLP` table
 
 * `note_nlp_id`: int
 * `note_id`: string
