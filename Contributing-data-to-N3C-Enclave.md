@@ -39,9 +39,5 @@ NOTE table
 * `term_modifiers`: string
 
  
-For the definition of these columns, please refer to the OHDSI CDM documentation at
-
-https://ohdsi.github.io/CommonDataModel/cdm531.html#NOTE and https://ohdsi.github.io/CommonDataModel/cdm531.html#NOTE_NLP
-
-respectively.
+For the definition of these columns, please refer to the OHDSI CDM documentation of the [NOTE](https://ohdsi.github.io/CommonDataModel/cdm531.html#NOTE) and [NOTE_NLP](https://ohdsi.github.io/CommonDataModel/cdm531.html#NOTE_NLP) tables.
 
