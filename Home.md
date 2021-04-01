@@ -17,6 +17,7 @@ The N3C NLP subgroup has been working on several items regarding COVID-19 relate
 * We design and develop infrastructure for concept extraction efforts from clinical texts.
   * [N3C NLP Infrastructure Overview](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/N3C-NLP-Infrastructure)
   * [OHNLP Backbone](https://github.com/OHNLP/Backbone)
+  * [Online Rule Editor](https://ohnlp.github.io/ohnlptk/ie_editor.html)
 * We work with N3C sites to contribute data to N3C Enclave.
   * [How to contribute data to N3C Enclave](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Contributing-data-to-N3C-Enclave)
 
