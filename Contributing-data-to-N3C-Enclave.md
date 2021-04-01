@@ -1,4 +1,5 @@
-Persons to contact for more information would be Stephanie Hong and Emily Pfaff. 
+Persons to contact for more information would be the [N3C Phenotype & Data Acquisition Workstream](https://covid.cd2h.org/N3C_phenotype) 
+Lead Emily Pfaff and the [N3C Data Ingestion and Harmonization](https://covid.cd2h.org/N3C_harmonization) Lead Stephanie Hong. 
 
 OHDSI CDM `NOTE`, `NOTE_NLP` table shared as CSV files.
 Note that `person_id`, `visit_occurrence_id` in the CDM `NOTE` table should match that used in the other data files in your submission. Per N3C Requests, `visit_occurrence_id` cannot have a non-matching key.
