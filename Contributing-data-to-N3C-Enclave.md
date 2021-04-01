@@ -1,3 +1,5 @@
+Persons to contact for more information would be Stephanie Hong and Emily Pfaff. 
+
 OHDSI CDM `NOTE`, `NOTE_NLP` table shared as CSV files.
 Note that `person_id`, `visit_occurrence_id` in the CDM `NOTE` table should match that used in the other data files in your submission. Per N3C Requests, `visit_occurrence_id` cannot have a non-matching key.
 
@@ -6,19 +8,19 @@ Data Schema is as follows - note the below for what columns should be truncated 
 NOTE table
 
 * `note_id`: string 
-* `person_id`: bigint - corresponding to the de-identified person_id in the rest of your submission
+* `person_id`: bigint - corresponding to the de-identified `person_id` in the rest of your submission
 * `note_date`: timestamp (ISO8601 Compliant yyyy-MM-dd'T'HH:mm:ssZ)
 * `note_datetime`: timestamp (ISO8601 Compliant)
 * `note_type_concept_id`: int
 * `note_class_concept_id`: int
-* `note_title`: string (but truncated due to PHI concerns)
-* `note_text`: string (but truncated due to PHI concerns)
+* `note_title`: string (**truncated** due to PHI concerns)
+* `note_text`: string (**truncated** due to PHI concerns)
 * `encoding_concept_id`: int
 * `language_concept_id`: int
-* `provider_id`: bigint (truncated due to PHI)
-* `visit_occurrence_id`: bigint - must match the rest of your submission
+* `provider_id`: bigint (**truncated** due to PHI)
+* `visit_occurrence_id`: bigint - **must match the rest of your submission**
 * `visit_detail_id`: null
-* `note_source_value`: string (truncated due to PHI)
+* `note_source_value`: string (**truncated** due to PHI)
 
  
 
@@ -27,7 +29,7 @@ NOTE table
 * `note_nlp_id`: int
 * `note_id`: string
 * `section_concept_id`: int
-* `snippet`: string (truncated due to PHI)
+* `snippet`: string (**truncated** due to PHI)
 * `offset`: int
 * `lexical_Variant`: string
 * `note_nlp_concept_id`: int
