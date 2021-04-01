@@ -1,0 +1,47 @@
+OHDSI CDM `NOTE`, `NOTE_NLP` table shared as CSV files.
+Note that `person_id`, `visit_occurrence_id` in the CDM `NOTE` table should match that used in the other data files in your submission. Per N3C Requests, `visit_occurrence_id` cannot have a non-matching key.
+
+Data Schema is as follows - note the below for what columns should be truncated for PHI:
+
+NOTE table
+
+* `note_id`: string 
+* `person_id`: bigint - corresponding to the de-identified person_id in the rest of your submission
+* `note_date`: timestamp (ISO8601 Compliant yyyy-MM-dd'T'HH:mm:ssZ)
+* `note_datetime`: timestamp (ISO8601 Compliant)
+* `note_type_concept_id`: int
+* `note_class_concept_id`: int
+* `note_title`: string (but truncated due to PHI concerns)
+* `note_text`: string (but truncated due to PHI concerns)
+* `encoding_concept_id`: int
+* `language_concept_id`: int
+* `provider_id`: bigint (truncated due to PHI)
+* `visit_occurrence_id`: bigint - must match the rest of your submission
+* `visit_detail_id`: null
+* `note_source_value`: string (truncated due to PHI)
+
+ 
+
+`NOTE_NLP `table
+
+* `note_nlp_id`: int
+* `note_id`: string
+* `section_concept_id`: int
+* `snippet`: string (truncated due to PHI)
+* `offset`: int
+* `lexical_Variant`: string
+* `note_nlp_concept_id`: int
+* `note_nlp_source_concept_id`: int (blank)
+* `nlp_system`: string
+* `nlp_date/nlp_datetime`: timestamp (ISO8601 Compliant)
+* `term_exists`: varchar(1) – Y/N
+* `term_temporal`: string
+* `term_modifiers`: string
+
+ 
+For the definition of these columns, please refer to the OHDSI CDM documentation at
+
+https://ohdsi.github.io/CommonDataModel/cdm531.html#NOTE and https://ohdsi.github.io/CommonDataModel/cdm531.html#NOTE_NLP
+
+respectively.
+
