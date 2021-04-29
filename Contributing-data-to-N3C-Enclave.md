@@ -40,7 +40,7 @@ Data Schema is as follows - note the below for what columns should be truncated 
 * `section_concept_id`: int
 * `snippet`: string (**truncated** due to PHI)
 * `offset`: int
-* `lexical_Variant`: string
+* `lexical_Variant`: (**truncated** due to PHI)
 * `note_nlp_concept_id`: int
 * `note_nlp_source_concept_id`: int (blank)
 * `nlp_system`: string
