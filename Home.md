@@ -11,9 +11,9 @@ The N3C NLP subgroup has been working on several items regarding COVID-19 relate
   * [How to contribute deid corpus](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Synthetic-directive-raw-document-creation)
   * [Deidentification Process](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Deidentification-Process)
 * We curate gold standard annotations from clinical texts for various COVID-19 related NLP tasks:
-  * COVID-19 signs and symptoms
+  * [COVID-19 signs and symptoms](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Annotation-guideline-for-COVID-19-concepts)
   * Adverse events of vaccinations
-  * Long COVID
+  * [Long COVID](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Long-COVID-annotation)
   * Social determinants of health
 * We design and develop infrastructure for concept extraction efforts from clinical texts.
   * [N3C NLP Infrastructure Overview](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/N3C-NLP-Infrastructure)
