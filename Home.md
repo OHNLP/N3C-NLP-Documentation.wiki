@@ -15,6 +15,7 @@ The N3C NLP subgroup has been working on several items regarding COVID-19 relate
   * Adverse events of vaccinations
   * [Long COVID](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Long-COVID-annotation)
   * Social determinants of health
+  * Context Classification  
 * We design and develop infrastructure for concept extraction efforts from clinical texts.
   * [N3C NLP Infrastructure Overview](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/N3C-NLP-Infrastructure)
   * [OHNLP Backbone](https://github.com/OHNLP/Backbone)
