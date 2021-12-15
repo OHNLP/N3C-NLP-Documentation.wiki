@@ -21,7 +21,7 @@ The N3C NLP subgroup has been working on several items regarding COVID-19 relate
   * [OHNLP Backbone](https://github.com/OHNLP/Backbone)
   * [Online Rule Editor](https://ohnlp.github.io/ohnlptk/ie_editor.html)
 * We work with N3C sites to contribute data to N3C Enclave.
-  * [How to contribute data to N3C Enclave](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Contributing-data-to-N3C-Enclave)
+  * [Preparing clinical texts for N3C Enclave](https://github.com/OHNLP/N3C-NLP-Documentation/wiki/Preparing-clinical-texts-for-N3C-Enclave)
 
 Please join us if you would like to know more or contribute! 
 
