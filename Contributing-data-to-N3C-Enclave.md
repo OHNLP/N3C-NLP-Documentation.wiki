@@ -1,8 +1,4 @@
-This page is the guide for contributing extracted NLP concepts to N3C Enclave. 
-
-# Contact 
-Persons to contact for more information would be the [N3C Phenotype & Data Acquisition Workstream](https://covid.cd2h.org/N3C_phenotype) 
-Lead Emily Pfaff and the [N3C Data Ingestion and Harmonization](https://covid.cd2h.org/N3C_harmonization) Lead Stephanie Hong. 
+This page is the guide for contributing extracted NLP concepts to N3C Enclave. For detailed instructions, please follow this [guide](https://github.com/National-COVID-Cohort-Collaborative/Phenotype_Data_Acquisition/wiki/NLP-Submission-Process) from the [N3C Phenotype & Data Acquisition Workstream](https://covid.cd2h.org/N3C_phenotype) and the [N3C Data Ingestion and Harmonization](https://covid.cd2h.org/N3C_harmonization). 
 
 # Preparing clinical texts
 Please follow the documentation of [OHNLP Backbone](https://github.com/OHNLP/Backbone) to prepare the clinical texts for COVID-19 related concept extraction. 
