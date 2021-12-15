@@ -5,7 +5,7 @@ Please follow the documentation of [OHNLP Backbone](https://github.com/OHNLP/Bac
 
 # Post-processing for OMOP CDM
 After the clinical concepts are extracted and stored in the OMOP CDM `NOTE_NLP` table via [OHNLP Backbone](https://github.com/OHNLP/Backbone), the OHDSI CDM `NOTE`, `NOTE_NLP` table shared as CSV files.
-Note that `person_id`, `visit_occurrence_id` in the CDM `NOTE` table should match that used in the other data files in your submission. Per N3C Requests, `visit_occurrence_id` cannot have a non-matching key.
+Note that `person_id`, `visit_occurrence_id` in the CDM `NOTE` table should match those used in the other data files in your submission. Per N3C Requests, `visit_occurrence_id` cannot have a non-matching key.
 
 ## Data  Schema
 Data Schema is as follows - note the below for what columns should be truncated for PHI:
