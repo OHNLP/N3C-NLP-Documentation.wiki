@@ -1,4 +1,4 @@
-This page is the guide for contributing extracted NLP concepts to N3C Enclave. For detailed instructions, please follow this [guide](https://github.com/National-COVID-Cohort-Collaborative/Phenotype_Data_Acquisition/wiki/NLP-Submission-Process) from the [N3C Phenotype & Data Acquisition Workstream](https://covid.cd2h.org/N3C_phenotype) and the [N3C Data Ingestion and Harmonization](https://covid.cd2h.org/N3C_harmonization). 
+This page documents the technical detail of contributing extracted NLP concepts to the N3C Enclave. For the standard operation procedure (SOP) as an N3C data contribution site, please refer to [the guide](https://github.com/National-COVID-Cohort-Collaborative/Phenotype_Data_Acquisition/wiki/NLP-Submission-Process) from the [N3C Phenotype & Data Acquisition Workstream](https://covid.cd2h.org/N3C_phenotype) and the [N3C Data Ingestion and Harmonization](https://covid.cd2h.org/N3C_harmonization). 
 
 # Preparing clinical texts
 Please follow the documentation of [OHNLP Backbone](https://github.com/OHNLP/Backbone) to prepare the clinical texts for COVID-19 related concept extraction. 
